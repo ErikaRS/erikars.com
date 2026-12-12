@@ -31,7 +31,7 @@ title: Recipes
 - [Browned Butter Honey Garlic Salmon](https://cafedelites.com/browned-butter-honey-garlic-salmon/) (next time, cook it less than recommended)
 - [Crisp-Skinned Roast Goose & Gravy](https://www.seriouseats.com/roast-goose-and-gravy-recipe)
 - [Curried Potato Noodles w/ Kale](http://www.google.com/url?q=http%3A%2F%2Finspiralized.com%2F2015%2F08%2F12%2Fcurried-potato-noodles-with-kale%2F&sa=D&sntz=1&usg=AFQjCNHUnp67mHZEfc93p8vJ048-cYG9BQ)
-- [Dark Chocolate & Parmesan Grilled Cheese](http://www.google.com/url?q=http%3A%2F%2Fwww.pccnaturalmarkets.com%2Fpcc%2Frecipes%2Fdark-chocolate-and-parmesan-grilled-cheese&sa=D&sntz=1&usg=AFQjCNGnIAI4wiDDVqdFLvTXqTaIOq-b7Q)
+- [Dark Chocolate and Parmesan Grilled Cheese](https://www.pccmarkets.com/recipes/recipe-detail/dark-chocolate-and-parmesan-grilled-cheese-12077)
 - [Garaetteok](https://www.maangchi.com/recipe/garaetteok) – Cylinder-shaped rice cake noodles
 - [Hot and Bubble Potato, Apple, and Cheese Gratin](http://www.google.com/url?q=http%3A%2F%2Fwww.pccnaturalmarkets.com%2Fpcc%2Frecipes%2Fhot-and-bubbly-potato-tart-apple-and-cheese-gratin&sa=D&sntz=1&usg=AFQjCNGrc7ft-exlUOGHH4efMKmjx_Bi_w)
 - [Hyderabadi Haleem](https://www.thedeliciouscrescent.com/haleem-recipe/)
@@ -193,6 +193,7 @@ title: Recipes
   - [Chocolate Cherry Brownies](http://www.google.com/url?q=http%3A%2F%2Fwww.101cookbooks.com%2Farchives%2Fchocolate-cherry-brownies-recipe.html&sa=D&sntz=1&usg=AFQjCNFozdsf__lQLk2CJoprhp6Jx3XBMQ)
   - [Chocolate Coffee ice box cake](https://www.yahoo.com/lifestyle/tried-chocolate-cake-ina-garten-183002811.html?guccounter=1)
   - [Chocolate Loaf Cake](http://www.google.com/url?q=http%3A%2F%2Fwww.101cookbooks.com%2Farchives%2Fchocolate-loaf-cake-recipe.html&sa=D&sntz=1&usg=AFQjCNGHKE75mNvarfIQWfApOu2_QJKCVg)
+  - [Chocolate Magic Cake](https://www.allrecipes.com/chocolate-magic-cake-12267483)
   - [Chocolate Mascarpone Brownies](http://www.google.com/url?q=http%3A%2F%2Fwww.food.com%2Frecipe%2Fchocolate-mascarpone-brownies-83867&sa=D&sntz=1&usg=AFQjCNHR9TOC3uWA5pOXXbRl4r3yXwGwMA)
   - [Chocolate Turtle Bean Tostadas](http://www.google.com/url?q=http%3A%2F%2Fmarcussamuelsson.com%2Frecipes%2Fchocolate-turtle-bean-tostadas-recipe&sa=D&sntz=1&usg=AFQjCNEHetB9FhsJkUfTeYF1cFQhLLpweg)
   - [Chocolate Raspberry Pavlova](https://www.nigella.com/recipes/chocolate-raspberry-pavlova)
