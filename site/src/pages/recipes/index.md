@@ -517,6 +517,7 @@ title: Recipes
   - [Garlic Scape Pesto](./side/garlic-scape-pesto/)
   - [I win at cornbread](./side/i-win-at-cornbread/)
   - [Oven Roasted Carrots with Tahini Dressing](./side/carrots-with-tahini/)
+  - [Raspberry & Dijon Ham Glaze & Sauce](./side/raspberry-dijon-ham-glaze-and-sauce/)
   - [Roaseted Beets with Hazelnuts and Honey](./side/roasted-beets-hazelnuts/)
   - [Roasted Garlic Butter](./side/roasted-garlic-butter/)
   - [Sous-vide Brown Sugar Sweet Potatoes with Pecans](./side/sous-vide-brown-sugar-sweet-potatoes-with-pecans/)
